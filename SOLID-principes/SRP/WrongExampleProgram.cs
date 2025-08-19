@@ -30,20 +30,20 @@ namespace EstudoSOLID.SRP
     }
   };
 
-  public class WrongExampleProgram
-  {
-    static void Main(string[] args)
-    {
-      var studentAdded = new StudentService().AddNewStudent(MockNewData.newStudent);
-      Console.WriteLine(studentAdded);
-      Console.WriteLine
-      (
-        $"Lista de alunos atualizada:\n{string.Join(
-          Environment.NewLine, MockDataBase.StudentsList.Select(
-            s => $"RA: {s.RA}, Nome: {s.Name}, Turma: {s.Class}"
-            )
-          )}"
-      );
-    }
-  }
+  // public class WrongExampleProgram
+  // {
+  //   static void Main(string[] args)
+  //   {
+  //     var studentAdded = new StudentService().AddNewStudent(MockNewData.newStudent);
+  //     Console.WriteLine(studentAdded);
+  //     Console.WriteLine
+  //     (
+  //       $"Lista de alunos atualizada:\n{string.Join(
+  //         Environment.NewLine, MockDataBase.StudentsList.Select(
+  //           s => $"RA: {s.RA}, Nome: {s.Name}, Turma: {s.Class}"
+  //           )
+  //         )}"
+  //     );
+  //   }
+  // }
 }

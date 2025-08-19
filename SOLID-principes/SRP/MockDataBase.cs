@@ -20,6 +20,11 @@ namespace EstudoSOLID.SRP
         Name = "Gabriel Sales",
         Class = "101"
       },
+      new Student {
+        RA = 4,
+        Name = "Miguel Lima",
+        Class = "101"
+      }
     ];
   };
 }

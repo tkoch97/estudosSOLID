@@ -6,8 +6,8 @@ namespace EstudoSOLID.SRP
   {
     public static readonly Student newStudent = new()
     {
-      RA = 4,
-      Name = "Miguel Lima",
+      RA = 0,
+      Name = "Renan Cândido",
       Class = "101"
     };
   }
